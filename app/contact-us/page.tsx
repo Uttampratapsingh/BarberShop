@@ -1,4 +1,25 @@
+import type { Metadata } from "next";
 import ContactSection from "./ContactSection";
+
+export const metadata: Metadata = {
+  title: "Contact & Book an Appointment",
+  description:
+    "Contact GSO Bridal Studio in Balachaur, Punjab, to ask about bridal makeup, hairstyling, salon services, and appointments.",
+  alternates: {
+    canonical: "/contact-us"
+  },
+  openGraph: {
+    title: "Contact & Book an Appointment",
+    description:
+      "Contact GSO Bridal Studio in Balachaur, Punjab, to ask about bridal makeup, hairstyling, salon services, and appointments.",
+    url: "/contact-us"
+  },
+  twitter: {
+    title: "Contact & Book an Appointment",
+    description:
+      "Contact GSO Bridal Studio in Balachaur, Punjab, to ask about bridal makeup, hairstyling, salon services, and appointments."
+  }
+};
 
 export default function ContactUsPage(){
   return (

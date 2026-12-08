@@ -86,7 +86,7 @@ const [isSubmitted, setIsSubmitted] = useState(false);
               </h2>
 
               <p className="mt-[31px] max-w-[760px] text-[16px] leading-[1.45] text-[#C05800] sm:text-[17px]">
-                Come visit us at our studio in Garhshankar. Click below to open
+                Come visit us at our studio in Balachaur. Click below to open
                 the location in Google Maps.
               </p>
 
@@ -148,7 +148,7 @@ const [isSubmitted, setIsSubmitted] = useState(false);
                   </h3>
 
                   <a
-                    href="mailto:tarandeep.singh01@gmail.com"
+                    href="mailto:rajjpal33@gmail.com"
                     className="mt-[12px] inline-block text-[15px] text-[#C05800] transition-colors duration-300 hover:text-[#C05800] sm:text-[16px]"
                   >
                     rajjpal33@gmail.com

@@ -1,8 +1,29 @@
+import type { Metadata } from "next";
 import BridalPortfolio from "./BridalPortfolio";
 import GoldenEraCTA from "./GoldenEraCTA";
 import GoldenMasterpieces from "./GoldenMasterpieces";
 import GoldenReviews from "./GoldenReviews";
 import PartyPortfolio from "./PartyPortfolio";
+
+export const metadata: Metadata = {
+  title: "Bridal Makeup Portfolio",
+  description:
+    "View bridal and party makeup work from GSO Bridal Studio in Balachaur, Punjab.",
+  alternates: {
+    canonical: "/our-work"
+  },
+  openGraph: {
+    title: "Bridal Makeup Portfolio",
+    description:
+      "View bridal and party makeup work from GSO Bridal Studio in Balachaur, Punjab.",
+    url: "/our-work"
+  },
+  twitter: {
+    title: "Bridal Makeup Portfolio",
+    description:
+      "View bridal and party makeup work from GSO Bridal Studio in Balachaur, Punjab."
+  }
+};
 
 export default function OurWorkPage(){
   return (

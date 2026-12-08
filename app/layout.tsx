@@ -11,8 +11,30 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Classic Bridal Studio",
-  description: "Frontend header mockup for Classic Bridal Studio"
+  metadataBase: new URL("https://www.gsobridalstudio.com"),
+  title: {
+    default: "GSO Bridal Studio | Bridal Makeup & Salon in Balachaur",
+    template: "%s | GSO Bridal Studio"
+  },
+  description:
+    "Bridal makeup, hairstyling, salon services, and beauty courses at GSO Bridal Studio in Balachaur, Punjab.",
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    siteName: "GSO Bridal Studio",
+    images: [
+      {
+        url: "/r11.png",
+        width: 1280,
+        height: 1280,
+        alt: "GSO Bridal Studio"
+      }
+    ]
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/r11.png"]
+  }
 };
 
 export default function RootLayout({

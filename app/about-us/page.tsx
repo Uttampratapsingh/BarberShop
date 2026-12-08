@@ -1,8 +1,29 @@
+import type { Metadata } from "next";
 import AboutLegacy from "./AboutLegacy";
 import BeautyFeatures from "./BeautyFeatures";
 import CommitmentSection from "./CommitmentSection";
 import OurFoundation from "./OurFoundation";
 import TransformationCTA from "./TransformationCTA";
+
+export const metadata: Metadata = {
+  title: "About Our Bridal Studio",
+  description:
+    "Meet GSO Bridal Studio in Balachaur, Punjab, and learn about our approach to bridal beauty, salon services, and professional care.",
+  alternates: {
+    canonical: "/about-us"
+  },
+  openGraph: {
+    title: "About Our Bridal Studio",
+    description:
+      "Meet GSO Bridal Studio in Balachaur, Punjab, and learn about our approach to bridal beauty, salon services, and professional care.",
+    url: "/about-us"
+  },
+  twitter: {
+    title: "About Our Bridal Studio",
+    description:
+      "Meet GSO Bridal Studio in Balachaur, Punjab, and learn about our approach to bridal beauty, salon services, and professional care."
+  }
+};
 
 export default function AboutUsPage(){
   return (

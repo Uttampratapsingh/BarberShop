@@ -1,6 +1,27 @@
+import type { Metadata } from "next";
 import BridalJourneyCTA from "./BridalJourneyCTA";
 import OurServices from "./OurServices";
 import WhyChooseUs from "./WhyChooseUs";
+
+export const metadata: Metadata = {
+  title: "Bridal Makeup & Beauty Services in Balachaur",
+  description:
+    "Explore bridal makeup, hairstyling, and beauty services offered by GSO Bridal Studio in Balachaur, Punjab.",
+  alternates: {
+    canonical: "/services"
+  },
+  openGraph: {
+    title: "Bridal Makeup & Beauty Services in Balachaur",
+    description:
+      "Explore bridal makeup, hairstyling, and beauty services offered by GSO Bridal Studio in Balachaur, Punjab.",
+    url: "/services"
+  },
+  twitter: {
+    title: "Bridal Makeup & Beauty Services in Balachaur",
+    description:
+      "Explore bridal makeup, hairstyling, and beauty services offered by GSO Bridal Studio in Balachaur, Punjab."
+  }
+};
 
 export default function ServicesPage(){
   return (

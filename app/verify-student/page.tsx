@@ -1,3 +1,13 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Verify Student",
+  robots: {
+    index: false,
+    follow: true
+  }
+};
+
 export default function VerifyStudentPage(){
   return (
     <main className="min-h-screen bg-[#713600] text-[#FDFBD4] flex items-start">
