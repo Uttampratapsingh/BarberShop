@@ -18,6 +18,9 @@ export const metadata: Metadata = {
   },
   description:
     "Bridal makeup, hairstyling, salon services, and beauty courses at GSO Bridal Studio in Balachaur, Punjab.",
+  icons: {
+    icon: "/r11.png"
+  },
   openGraph: {
     type: "website",
     locale: "en_IN",
