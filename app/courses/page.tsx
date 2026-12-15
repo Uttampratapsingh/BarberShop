@@ -6,6 +6,31 @@ import OurCourses from "./OurCourses";
 import SeoJsonLd from "../components/SeoJsonLd";
 import FaqJsonLd from "../components/FaqJsonLd";
 
+const courseJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "GSO Beauty Academy courses",
+  itemListElement: [
+    "Hair Designing",
+    "Nail Artistry",
+    "Skin Care Expertise",
+    "Advance Makeup"
+  ].map((name, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    item: {
+      "@type": "Course",
+      name,
+      description: `Professional ${name} training at GSO Beauty Academy in Balachaur.`,
+      provider: {
+        "@type": "Organization",
+        "@id": "https://www.gsobridalstudio.com/#organization",
+        name: "GSO Bridal Studio"
+      }
+    }
+  }))
+};
+
 export const metadata: Metadata = {
   title: "Makeup Artist & Beauty Courses in Balachaur",
   description:
@@ -17,9 +42,11 @@ export const metadata: Metadata = {
     title: "Beauty & Makeup Courses in Balachaur",
     description:
       "Explore beauty and makeup education programs at GSO Bridal Studio in Balachaur, Punjab.",
-    url: "/courses"
+    url: "/courses",
+    images: ["/og-image.jpg"]
   },
   twitter: {
+    card: "summary_large_image",
     title: "Beauty & Makeup Courses in Balachaur",
     description:
       "Explore beauty and makeup education programs at GSO Bridal Studio in Balachaur, Punjab."
@@ -29,6 +56,12 @@ export const metadata: Metadata = {
 export default function CoursesPage(){
   return (
     <main className="min-h-screen bg-[#713600] text-[#FDFBD4] flex items-start">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(courseJsonLd).replace(/</g, "\\u003c")
+        }}
+      />
       <SeoJsonLd breadcrumbs={[
         { name: "Home", item: "https://www.gsobridalstudio.com/" },
         { name: "Courses", item: "https://www.gsobridalstudio.com/courses" }

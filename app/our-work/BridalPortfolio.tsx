@@ -13,19 +13,19 @@ const bridalCards: BridalCard[] = [
     id: 1,
     title: "Luxe Bridal Collection",
     image:
-      "/r5.png",
+      "/r5.webp",
   },
   {
     id: 2,
     title: "Luxe Bridal Collection",
     image:
-    "/r6.png",
+    "/r6.webp",
   },
   {
     id: 3,
     title: "Luxe Bridal Collection",
     image:
-"/r7.png",
+"/r7.webp",
   },
 ];
 
@@ -114,6 +114,10 @@ export default function BridalPortfolio() {
                 <img
                   src={card.image}
                   alt={`${card.title} bridal makeup look by GSO Bridal Studio in Balachaur`}
+                  width={1260}
+                  height={1582}
+                  loading="lazy"
+                  decoding="async"
                   className="portfolio-card-image absolute inset-0 z-0 h-full w-full object-cover object-center transition-transform duration-1000 ease-out group-hover:scale-[1.08]"
                 />
 

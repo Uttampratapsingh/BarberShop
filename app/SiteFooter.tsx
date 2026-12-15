@@ -18,8 +18,12 @@ const SiteFooter = () => {
                     <div className="footer-item footer-item-1">
                         <div className="hidden md:block">
                             <img
-                                src="/r11.png"
+                                src="/r11.webp"
                                 alt="GSO Bridal Studio beauty salon and makeup academy in Balachaur"
+                                width={190}
+                                height={190}
+                                loading="lazy"
+                                decoding="async"
                                 className="h-auto w-[190px] object-contain transition-all duration-500 group-hover:scale-105 group-hover:brightness-125"
                             />
                         </div>
@@ -105,7 +109,7 @@ const SiteFooter = () => {
                             </a>
                             <a href="https://maps.app.goo.gl/36g3yJB8tT1NUc8v9?g_st=iw" target="_blank" rel="noreferrer" className="block transition-all duration-300 hover:translate-x-1 hover:text-[#C05800]">
                                 <span className="mb-1 block text-sm uppercase tracking-[0.2em] text-[#8A5A2B]">Studio</span>
-                                Bulewal Morh, Near Kulwinder DJ, Balachur-Bhaddi Road, Balachur, Punjab 144521
+                                Bulewal Morh, Near Kulwinder DJ, Balachaur-Bhaddi Road, Balachaur, Punjab 144521
                             </a>
                             <div>
                                 <span className="mb-1 block text-sm uppercase tracking-[0.2em] text-[#8A5A2B]">Hours</span>

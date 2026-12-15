@@ -135,7 +135,7 @@ const [isSubmitted, setIsSubmitted] = useState(false);
                 <p className="mt-[12px] max-w-[390px] text-[15px] leading-[1.55] text-[#C05800] sm:text-[16px]">
                   Bulewal Morh, Near Kulwinder DJ,
                   <br />
-                  Balachur-Bhaddi Road, Balachur,
+                  Balachaur-Bhaddi Road, Balachaur,
                   <br />
                   Punjab 144521
                 </p>

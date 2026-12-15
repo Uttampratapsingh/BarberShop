@@ -13,19 +13,19 @@ const portfolioCards: PortfolioCard[] = [
     id: 1,
     title: "Luxe Party Collection",
     image:
-      "/r8.jpeg",
+      "/r8.webp",
   },
   {
     id: 2,
     title: "Luxe Party Collection",
     image:
-      "/r9.jpeg",
+      "/r9.webp",
   },
   {
     id: 3,
     title: "Luxe Party Collection",
     image:
-      "/r10.jpeg",
+      "/r10.webp",
   },
 ];
 
@@ -113,6 +113,10 @@ export default function PartyPortfolio() {
                 <img
                   src={card.image}
                   alt={`${card.title} party makeup look by GSO Bridal Studio in Balachaur`}
+                  width={1179}
+                  height={1313}
+                  loading="lazy"
+                  decoding="async"
                   className="portfolio-card-image absolute inset-0 z-0 h-full w-full object-cover object-center brightness-[0.82] saturate-[0.9] transition-all duration-1000 ease-out group-hover:scale-[1.08] group-hover:brightness-100 group-hover:saturate-100"
                 />
 

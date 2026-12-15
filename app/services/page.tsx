@@ -5,6 +5,36 @@ import WhyChooseUs from "./WhyChooseUs";
 import SeoJsonLd from "../components/SeoJsonLd";
 import FaqJsonLd from "../components/FaqJsonLd";
 
+const serviceJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "GSO Bridal Studio beauty services",
+  itemListElement: [
+    "Bridal Makeup",
+    "Party Makeup",
+    "Bridal Hairstyling",
+    "Facials and Cleanups",
+    "Waxing Services",
+    "Nail Services"
+  ].map((name, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    item: {
+      "@type": "Service",
+      name,
+      provider: {
+        "@type": "BeautySalon",
+        "@id": "https://www.gsobridalstudio.com/#beautysalon",
+        name: "GSO Bridal Studio"
+      },
+      areaServed: {
+        "@type": "AdministrativeArea",
+        name: "Balachaur, Punjab"
+      }
+    }
+  }))
+};
+
 export const metadata: Metadata = {
   title: "Bridal Makeup & Party Makeup Services in Balachaur",
   description:
@@ -16,9 +46,11 @@ export const metadata: Metadata = {
     title: "Bridal Makeup & Beauty Services in Balachaur",
     description:
       "Explore bridal makeup, hairstyling, and beauty services offered by GSO Bridal Studio in Balachaur, Punjab.",
-    url: "/services"
+    url: "/services",
+    images: ["/og-image.jpg"]
   },
   twitter: {
+    card: "summary_large_image",
     title: "Bridal Makeup & Beauty Services in Balachaur",
     description:
       "Explore bridal makeup, hairstyling, and beauty services offered by GSO Bridal Studio in Balachaur, Punjab."
@@ -28,6 +60,12 @@ export const metadata: Metadata = {
 export default function ServicesPage(){
   return (
     <main className="min-h-screen bg-[#713600] text-[#FDFBD4] flex items-start mt-10">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(serviceJsonLd).replace(/</g, "\\u003c")
+        }}
+      />
       <SeoJsonLd breadcrumbs={[
         { name: "Home", item: "https://www.gsobridalstudio.com/" },
         { name: "Services", item: "https://www.gsobridalstudio.com/services" }

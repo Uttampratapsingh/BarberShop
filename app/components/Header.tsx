@@ -17,8 +17,11 @@ const navItems: { label: string; href: string }[] = [
 function LogoMark() {
   return (
     <img
-      src="/r11.png"
+      src="/r11.webp"
       alt="GSO Bridal Studio bridal makeup and beauty salon in Balachaur"
+      width={170}
+      height={170}
+      fetchPriority="high"
       className="h-[66px] w-[140px] shrink-0 object-contain md:h-[70px] md:w-[170px] ml-[-20px] md:ml-[-50px]"
     />
   );

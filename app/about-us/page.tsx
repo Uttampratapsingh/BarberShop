@@ -17,9 +17,11 @@ export const metadata: Metadata = {
     title: "About Our Bridal Studio",
     description:
       "Meet GSO Bridal Studio in Balachaur, Punjab, and learn about our approach to bridal beauty, salon services, and professional care.",
-    url: "/about-us"
+    url: "/about-us",
+    images: ["/og-image.jpg"]
   },
   twitter: {
+    card: "summary_large_image",
     title: "About Our Bridal Studio",
     description:
       "Meet GSO Bridal Studio in Balachaur, Punjab, and learn about our approach to bridal beauty, salon services, and professional care."

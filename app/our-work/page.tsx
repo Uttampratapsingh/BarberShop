@@ -17,9 +17,11 @@ export const metadata: Metadata = {
     title: "Bridal Makeup Portfolio",
     description:
       "View bridal and party makeup work from GSO Bridal Studio in Balachaur, Punjab.",
-    url: "/our-work"
+    url: "/our-work",
+    images: ["/og-image.jpg"]
   },
   twitter: {
+    card: "summary_large_image",
     title: "Bridal Makeup Portfolio",
     description:
       "View bridal and party makeup work from GSO Bridal Studio in Balachaur, Punjab."

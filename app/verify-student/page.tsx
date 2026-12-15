@@ -4,10 +4,7 @@ export const metadata: Metadata = {
   title: "Verify Student",
   robots: {
     index: false,
-    follow: true
-  },
-  alternates: {
-    canonical: "/verify-student"
+    follow: false
   }
 };
 

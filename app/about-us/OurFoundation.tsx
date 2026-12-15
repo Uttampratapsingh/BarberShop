@@ -22,8 +22,12 @@ const OurFoundation = () => {
                         <div className="foundation-image group relative overflow-hidden rounded-2xl border border-[#C05800]/45 bg-[#713600] shadow-[0_0_30px_rgba(56, 36, 13, 0.45)]">
                             <div className="relative aspect-[4/5] min-h-[420px] sm:min-h-[500px] lg:aspect-auto lg:h-[560px]">
                                 <img
-                                    src="/r4.jpeg"
+                                    src="/r4.webp"
                                     alt="GSO Bridal Studio team and bridal makeup workspace in Balachaur"
+                                    width={960}
+                                    height={1280}
+                                    loading="lazy"
+                                    decoding="async"
                                     className="h-full w-full object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-105"
                                 />
 

@@ -6,11 +6,11 @@ const BridalServices = () => {
     const services = [
         {
             title: "Pre-Bridal Packages",
-            image: "/r1.jpeg",
+            image: "/r1.webp",
         },
         {
             title: "Wedding Day Services",
-            image: "/r2.jpeg",
+            image: "/r2.webp",
         },
     ];
 
@@ -290,6 +290,10 @@ const BridalServices = () => {
                                 <img
                                     src={service.image}
                                     alt={`${service.title} at GSO Bridal Studio in Balachaur`}
+                                    width={1179}
+                                    height={1345}
+                                    loading="lazy"
+                                    decoding="async"
                                     className="
                                         service-card-image
 

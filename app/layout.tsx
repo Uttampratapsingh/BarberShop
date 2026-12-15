@@ -27,6 +27,9 @@ export const metadata: Metadata = {
     "makeup course Balachaur",
     "beauty academy Balachaur"
   ],
+  alternates: {
+    canonical: "/"
+  },
   authors: [{ name: "GSO Bridal Studio" }],
   creator: "GSO Bridal Studio",
   publisher: "GSO Bridal Studio",
@@ -43,18 +46,15 @@ export const metadata: Metadata = {
       "max-video-preview": -1
     }
   },
-  alternates: {
-    canonical: "/"
-  },
   icons: {
     icon: [
       {
         url: "/favicon.png",
-        type: "image/png",
+        type: "image/webp",
         sizes: "192x192"
       },
       {
-        url: "/r11.png",
+        url: "/r11.webp",
         type: "image/png",
         sizes: "1254x1254"
       }
@@ -68,16 +68,19 @@ export const metadata: Metadata = {
     siteName: "GSO Bridal Studio",
     images: [
       {
-        url: "/r11.png",
-        width: 1280,
-        height: 1280,
-        alt: "GSO Bridal Studio"
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "GSO Bridal Studio bridal makeup and beauty courses in Balachaur"
       }
     ]
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/r11.png"]
+    title: "GSO Bridal Studio | Bridal Makeup in Balachaur",
+    description:
+      "Bridal makeup, party makeup, hairstyling, salon services, and professional beauty courses in Balachaur.",
+    images: ["/og-image.jpg"]
   }
 };
 

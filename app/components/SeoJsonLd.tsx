@@ -19,19 +19,20 @@ export default function SeoJsonLd({ breadcrumbs }: SeoJsonLdProps) {
       description: "Bridal makeup, party makeup, hairstyling, salon services, and professional beauty courses in Balachaur, Punjab.",
       logo: {
         "@type": "ImageObject",
-        url: `${siteUrl}/r11.png`
+        url: `${siteUrl}/og-image.jpg`,
+        width: 1200,
+        height: 630
       },
       telephone: "+919781265400",
       email: "rajjpal33@gmail.com",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Bulewal Morh, Near Kulwinder DJ, Balachur-Bhaddi Road",
+        streetAddress: "Bulewal Morh, Near Kulwinder DJ, Balachaur-Bhaddi Road",
         addressLocality: "Balachaur",
         addressRegion: "Punjab",
         postalCode: "144521",
         addressCountry: "IN"
-      },
-      sameAs: []
+      }
     },
     {
       "@type": "WebSite",

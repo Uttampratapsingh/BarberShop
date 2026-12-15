@@ -14,9 +14,11 @@ export const metadata: Metadata = {
     title: "Contact & Book an Appointment",
     description:
       "Contact GSO Bridal Studio in Balachaur, Punjab, to ask about bridal makeup, hairstyling, salon services, and appointments.",
-    url: "/contact-us"
+    url: "/contact-us",
+    images: ["/og-image.jpg"]
   },
   twitter: {
+    card: "summary_large_image",
     title: "Contact & Book an Appointment",
     description:
       "Contact GSO Bridal Studio in Balachaur, Punjab, to ask about bridal makeup, hairstyling, salon services, and appointments."
@@ -37,7 +39,7 @@ export default function ContactUsPage(){
         },
         {
           question: "Where is GSO Bridal Studio located?",
-          answer: "GSO Bridal Studio is at Bulewal Morh, Near Kulwinder DJ, Balachur-Bhaddi Road, Balachaur, Punjab 144521."
+          answer: "GSO Bridal Studio is at Bulewal Morh, Near Kulwinder DJ, Balachaur-Bhaddi Road, Balachaur, Punjab 144521."
         },
         {
           question: "How quickly will GSO Bridal Studio respond?",

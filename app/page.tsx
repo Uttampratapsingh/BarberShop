@@ -20,9 +20,11 @@ export const metadata: Metadata = {
     title: "Bridal Makeup & Beauty Salon in Balachaur",
     description:
       "HD and airbrush bridal makeup, Punjabi wedding looks, hairstyling, salon services, and beauty courses in Balachaur.",
-    url: siteUrl
+    url: siteUrl,
+    images: ["/og-image.jpg"]
   },
   twitter: {
+    card: "summary_large_image",
     title: "Bridal Makeup & Salon in Balachaur",
     description:
       "Discover bridal makeup, hairstyling, salon services, and beauty courses at GSO Bridal Studio in Balachaur, Punjab."
@@ -32,9 +34,11 @@ export const metadata: Metadata = {
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "BeautySalon",
+  "@id": `${siteUrl}/#beautysalon`,
   name: "GSO Bridal Studio",
   url: siteUrl,
-  image: `${siteUrl}/r11.png`,
+  image: `${siteUrl}/og-image.jpg`,
+  hasMap: "https://maps.app.goo.gl/36g3yJB8tT1NUc8v9?g_st=iw",
   telephone: "+919781265400",
   email: "rajjpal33@gmail.com",
   description: "GSO Bridal Studio provides bridal makeup, party makeup, hairstyling, salon services, and professional beauty courses in Balachaur, Punjab.",
@@ -46,22 +50,16 @@ const localBusinessJsonLd = {
     {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
         "Saturday",
         "Sunday"
       ],
       opens: "09:00",
-      closes: "19:00"
+      closes: "20:00"
     }
   ],
-  priceRange: "₹200",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Bulewal Morh, Near Kulwinder DJ, Balachur-Bhaddi Road",
+    streetAddress: "Bulewal Morh, Near Kulwinder DJ, Balachaur-Bhaddi Road",
     addressLocality: "Balachaur",
     addressRegion: "Punjab",
     postalCode: "144521",
