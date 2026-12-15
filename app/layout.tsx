@@ -47,7 +47,20 @@ export const metadata: Metadata = {
     canonical: "/"
   },
   icons: {
-    icon: "/r11.png"
+    icon: [
+      {
+        url: "/favicon.png",
+        type: "image/png",
+        sizes: "192x192"
+      },
+      {
+        url: "/r11.png",
+        type: "image/png",
+        sizes: "1254x1254"
+      }
+    ],
+    shortcut: "/favicon.png",
+    apple: "/favicon.png"
   },
   openGraph: {
     type: "website",
