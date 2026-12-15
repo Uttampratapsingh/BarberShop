@@ -3,12 +3,13 @@ import BridalPortfolio from "./BridalPortfolio";
 import GoldenEraCTA from "./GoldenEraCTA";
 import GoldenMasterpieces from "./GoldenMasterpieces";
 import GoldenReviews from "./GoldenReviews";
+import SeoJsonLd from "../components/SeoJsonLd";
 import PartyPortfolio from "./PartyPortfolio";
 
 export const metadata: Metadata = {
-  title: "Bridal Makeup Portfolio",
+  title: "Bridal Makeup Portfolio in Punjab",
   description:
-    "View bridal and party makeup work from GSO Bridal Studio in Balachaur, Punjab.",
+    "View Punjabi bridal makeup, engagement makeup, reception looks, party makeup, and hairstyling portfolio work by GSO Bridal Studio in Balachaur.",
   alternates: {
     canonical: "/our-work"
   },
@@ -28,6 +29,10 @@ export const metadata: Metadata = {
 export default function OurWorkPage(){
   return (
     <main className="our-work-page min-h-screen bg-[#713600] text-[#FDFBD4] items-start">
+      <SeoJsonLd breadcrumbs={[
+        { name: "Home", item: "https://www.gsobridalstudio.com/" },
+        { name: "Our Work", item: "https://www.gsobridalstudio.com/our-work" }
+      ]} />
         <GoldenMasterpieces/>
         <div className="our-work-divider" aria-hidden="true"><span /></div>
         <BridalPortfolio/>

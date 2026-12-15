@@ -138,13 +138,13 @@ export default function GoldenCareerPath() {
       {/* Content */}
       <div className=" border-t-1 border-[#C05800] relative z-10 mx-auto flex min-h-[640px] max-w-[1500px] flex-col items-center justify-center text-center">
         {/* Heading */}
-        <h1
+        <h2
           className={`text-[44px] font-extrabold leading-[1.05] tracking-[-0.05em] text-[#38240D] transition-all duration-1000 ease-out sm:text-[54px] md:text-[64px] lg:text-[68px] ${
             visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
           }`}
         >
           Forge Your Golden Career Path
-        </h1>
+        </h2>
 
         {/* Description */}
         <p

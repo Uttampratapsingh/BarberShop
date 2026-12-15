@@ -21,7 +21,7 @@ export default function BridalJourneyCTA() {
 
       <div className="relative z-10 mx-auto flex min-h-[595px] max-w-[1500px] flex-col items-center justify-center text-center">
         {/* Heading */}
-        <h1
+        <h2
           className="
             text-[44px]
             font-extrabold
@@ -36,7 +36,7 @@ export default function BridalJourneyCTA() {
           "
         >
           Begin Your Bridal Journey
-        </h1>
+        </h2>
 
         {/* Description */}
         <p

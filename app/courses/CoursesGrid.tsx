@@ -15,7 +15,7 @@ const courses: Course[] = [
     id: 1,
     title: "Hair Designing",
     description:
-      "Master cutting-edge techniques from classic cuts to modern trends",
+      "Learn professional hair cutting, colouring, styling, and bridal hair techniques",
     image:
       "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1400&q=90",
     icon: "hair",
@@ -24,7 +24,7 @@ const courses: Course[] = [
     id: 2,
     title: "Nail Artistry",
     description:
-      "Master manicures, pedicures, and creative nail designs",
+      "Practice professional manicures, pedicures, nail art, gel work, and nail extensions",
     image:
       "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1400&q=90",
     icon: "nail",
@@ -33,7 +33,7 @@ const courses: Course[] = [
     id: 3,
     title: "Skin Care Expertise",
     description:
-      "Advanced dermatological knowledge and treatment techniques",
+      "Learn professional facial care, skin analysis, cleanup, and beauty treatment techniques",
     image:
       "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1400&q=90",
     icon: "skin",
@@ -42,7 +42,7 @@ const courses: Course[] = [
     id: 4,
     title: "Advance Makeup Course",
     description:
-      "Specialized training for wedding day perfection",
+      "Build bridal, HD, airbrush, party, and professional makeup artistry skills",
     image:
       "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1400&q=90",
     icon: "makeup",
@@ -168,7 +168,7 @@ export default function CoursesGrid() {
               <div className="course-image-frame relative h-[335px] overflow-hidden rounded-[7px] bg-[#713600]">
                 <img
                   src={course.image}
-                  alt={course.title}
+                  alt={`${course.title} professional beauty course at GSO Bridal Studio`}
                   className="course-image absolute inset-0 z-0 h-full w-full object-cover brightness-[0.55] saturate-[0.85] opacity-100 transition-all duration-[900ms] ease-out group-hover:scale-[1.07] group-hover:brightness-[0.72] group-hover:saturate-100"
                 />
 

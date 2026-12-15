@@ -23,7 +23,7 @@ const OurFoundation = () => {
                             <div className="relative aspect-[4/5] min-h-[420px] sm:min-h-[500px] lg:aspect-auto lg:h-[560px]">
                                 <img
                                     src="/r4.jpeg"
-                                    alt="Classic Bridal Studio"
+                                    alt="GSO Bridal Studio team and bridal makeup workspace in Balachaur"
                                     className="h-full w-full object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-105"
                                 />
 

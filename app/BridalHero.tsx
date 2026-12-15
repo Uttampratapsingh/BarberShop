@@ -48,9 +48,9 @@ const BridalHero = () => {
                             opacity-100
                         "
                     >
-                        GSO Bridal Studio
+                        Bridal Makeup Studio
                         <br />
-                        Salon & Academy
+                        in Balachaur
                     </h1>
 
                     {/* Description */}

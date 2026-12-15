@@ -47,7 +47,7 @@ export default function OurCourses() {
               lg:text-[72px]
             "
           >
-            Our Courses
+            Makeup & Beauty Courses in Balachaur
           </h1>
 
           {/* Subtitle */}
@@ -65,7 +65,7 @@ export default function OurCourses() {
               md:text-[22px]
             "
           >
-            Explore our range of golden-standard beauty education
+            Professional hair, makeup, nail, and skin care education
           </p>
         </div>
 

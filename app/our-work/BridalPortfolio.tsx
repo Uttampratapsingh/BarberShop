@@ -113,7 +113,7 @@ export default function BridalPortfolio() {
                 {/* Image */}
                 <img
                   src={card.image}
-                  alt={card.title}
+                  alt={`${card.title} bridal makeup look by GSO Bridal Studio in Balachaur`}
                   className="portfolio-card-image absolute inset-0 z-0 h-full w-full object-cover object-center transition-transform duration-1000 ease-out group-hover:scale-[1.08]"
                 />
 

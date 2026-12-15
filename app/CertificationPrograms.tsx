@@ -68,7 +68,7 @@ const CertificationPrograms = () => {
                             <div className="relative h-[350px] overflow-hidden sm:h-[360px] lg:h-[350px]">
                                 <img
                                     src={program.image}
-                                    alt={program.title}
+                                    alt={`${program.title} beauty course at GSO Bridal Studio`}
                                     className="cert-image h-full w-full object-cover transition-transform duration-1000 ease-out group-hover:scale-110"
                                 />
 

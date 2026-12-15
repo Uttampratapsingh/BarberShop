@@ -13,31 +13,31 @@ const services: Service[] = [
     id: 1,
     title: "Facials & Cleanups",
     description:
-      "Rejuvenating treatments including Dr. Rashel, Vedic Line, and Hydra Facial therapies",
+      "Facial and cleanup treatments for bridal preparation, including Dr. Rashel, Vedic Line, and Hydra Facial therapies",
   },
   {
     id: 2,
     title: "Waxing Services",
     description:
-      "Complete hair removal solutions for body and special occasions",
+      "Professional waxing solutions for bridal, party, and everyday beauty appointments",
   },
   {
     id: 3,
     title: "Nail Services",
     description:
-      "Premium nail art, extensions, and creative designs with gel options",
+      "Premium nail art, nail extensions, manicures, pedicures, and creative gel nail designs",
   },
   {
     id: 4,
     title: "Bridal Makeup",
     description:
-      "Complete bridal transformation with HD, Airbrush, and professional styling",
+      "HD and airbrush bridal makeup with hairstyling and complete wedding-day transformation",
   },
   {
     id: 5,
     title: "Hair Services",
     description:
-      "Coloring, spa treatments, and professional styling for all hair types",
+      "Hair colouring, spa treatments, bridal hairstyling, and professional styling for all hair types",
   },
   {
     id: 6,
@@ -75,11 +75,11 @@ export default function OurServices() {
           }`}
         >
           <h1 className="text-[48px] font-extrabold leading-[1] tracking-[-0.045em] text-[#38240D] sm:text-[58px] md:text-[64px] lg:text-[68px]">
-            Our Services
+            Bridal Makeup & Beauty Services
           </h1>
 
           <p className="mt-[28px] text-[19px] font-normal tracking-[-0.015em] text-[#713600] sm:text-[21px] md:text-[22px]">
-            Explore our range of golden-standard services.
+            Bridal, party, and beauty services in Balachaur, Punjab
           </p>
 
           {/* Divider */}

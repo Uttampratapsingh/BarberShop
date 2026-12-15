@@ -273,7 +273,7 @@ export default function TransformationCTA() {
 
         <img
           src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=2200&q=90"
-          alt=""
+          alt="Bridal makeup transformation consultation at GSO Bridal Studio"
           className="
             cta-background
             absolute

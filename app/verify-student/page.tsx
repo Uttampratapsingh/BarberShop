@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   robots: {
     index: false,
     follow: true
+  },
+  alternates: {
+    canonical: "/verify-student"
   }
 };
 

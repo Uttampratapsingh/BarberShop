@@ -4,13 +4,15 @@ const siteUrl = "https://www.gsobridalstudio.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    "",
-    "/about-us",
-    "/services",
-    "/our-work",
-    "/courses",
-    "/contact-us"
-  ].map((path) => ({
-    url: `${siteUrl}${path}`
+    { path: "", changeFrequency: "weekly" as const, priority: 1 },
+    { path: "/about-us", changeFrequency: "monthly" as const, priority: 0.7 },
+    { path: "/services", changeFrequency: "monthly" as const, priority: 0.9 },
+    { path: "/our-work", changeFrequency: "weekly" as const, priority: 0.8 },
+    { path: "/courses", changeFrequency: "monthly" as const, priority: 0.9 },
+    { path: "/contact-us", changeFrequency: "yearly" as const, priority: 0.8 }
+  ].map(({ path, changeFrequency, priority }) => ({
+    url: `${siteUrl}${path}`,
+    changeFrequency,
+    priority
   }));
 }

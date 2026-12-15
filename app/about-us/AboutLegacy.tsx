@@ -37,7 +37,7 @@ const AboutLegacy = () => {
 
                     {/* Heading */}
                     <h1 className="text-5xl font-extrabold leading-tight tracking-tight text-[#FDFBD4] sm:text-6xl md:text-7xl lg:text-[76px]">
-                        About Our Legacy
+                        Bridal Makeup Artist in Balachaur
                     </h1>
 
                     {/* Subtitle */}

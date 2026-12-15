@@ -18,7 +18,7 @@ function LogoMark() {
   return (
     <img
       src="/r11.png"
-      alt="Classic Bridal Studio"
+      alt="GSO Bridal Studio bridal makeup and beauty salon in Balachaur"
       className="h-[66px] w-[140px] shrink-0 object-contain md:h-[70px] md:w-[170px] ml-[-20px] md:ml-[-50px]"
     />
   );
@@ -36,7 +36,7 @@ export default function Header() {
       <div className="relative mx-auto flex h-[60px] sm:h-[70px] md:h-[80px] w-full max-w-[1920px] items-center gap-6 px-4 sm:px-10 lg:px-16 xl:px-20">
         <Link
           href="/"
-          aria-label="Classic Bridal Studio home"
+          aria-label="GSO Bridal Studio bridal makeup and beauty salon home"
           className="z-10 shrink-0 transition duration-200 hover:opacity-90 active:scale-95"
         >
           <LogoMark />

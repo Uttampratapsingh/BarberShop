@@ -256,7 +256,7 @@ export default function BeautyFeatures() {
                   {/* Background Image */}
                   <img
                     src={card.image}
-                    alt=""
+                    alt="Professional bridal beauty and makeup transformation services"
                     className="
                       beauty-card-image
                       absolute

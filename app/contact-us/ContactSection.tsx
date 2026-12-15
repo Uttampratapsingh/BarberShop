@@ -81,9 +81,9 @@ const [isSubmitted, setIsSubmitted] = useState(false);
           >
             {/* Visit Studio */}
             <div className="flex min-h-[355px] flex-col items-center justify-center px-6 text-center sm:px-10">
-              <h2 className="text-[29px] font-extrabold leading-none tracking-[-0.04em] text-[#C05800] sm:text-[32px]">
+              <h1 className="text-[29px] font-extrabold leading-none tracking-[-0.04em] text-[#C05800] sm:text-[32px]">
                 Visit Our Studio
-              </h2>
+              </h1>
 
               <p className="mt-[31px] max-w-[760px] text-[16px] leading-[1.45] text-[#C05800] sm:text-[17px]">
                 Come visit us at our studio in Balachaur. Click below to open

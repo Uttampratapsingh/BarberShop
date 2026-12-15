@@ -19,16 +19,15 @@ const SiteFooter = () => {
                         <div className="hidden md:block">
                             <img
                                 src="/r11.png"
-                                alt="GSO Bridal Studio"
+                                alt="GSO Bridal Studio beauty salon and makeup academy in Balachaur"
                                 className="h-auto w-[190px] object-contain transition-all duration-500 group-hover:scale-105 group-hover:brightness-125"
                             />
                         </div>
 
                         <p className="mt-10 max-w-[520px] text-lg leading-relaxed text-[#6B4A2A]">
-                            Premium bridal beauty studio specializing in creating elegant,
-                            personalized bridal looks. We combine professional makeup,
-                            hairstyling and beauty expertise to transform every bride into
-                            her most beautiful self.
+                            GSO Bridal Studio is a Balachaur bridal makeup and beauty
+                            studio offering personalized bridal makeup, hairstyling,
+                            party makeup, salon services, and professional beauty courses.
                         </p>
 
                         <div className="mt-10 flex items-center gap-5">

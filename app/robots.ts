@@ -6,7 +6,8 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
       userAgent: "*",
-      allow: "/"
+      allow: "/",
+      disallow: "/verify-student"
     },
     sitemap: `${siteUrl}/sitemap.xml`
   };

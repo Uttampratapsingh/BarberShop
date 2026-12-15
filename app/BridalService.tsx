@@ -289,7 +289,7 @@ const BridalServices = () => {
 
                                 <img
                                     src={service.image}
-                                    alt={service.title}
+                                    alt={`${service.title} at GSO Bridal Studio in Balachaur`}
                                     className="
                                         service-card-image
 

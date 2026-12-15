@@ -28,7 +28,7 @@ export default function GoldenMasterpieces() {
               xl:text-[96px]
             "
           >
-            Golden Masterpieces
+            Bridal Makeup Portfolio
           </h1>
 
           <p

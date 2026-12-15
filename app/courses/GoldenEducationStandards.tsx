@@ -62,9 +62,9 @@ export default function GoldenEducationStandards() {
               : "translate-y-8 opacity-0"
           }`}
         >
-          <h1 className="md:mt-20 text-[42px] font-extrabold leading-none tracking-[-0.045em] text-[#38240D] sm:text-[50px] md:text-[56px] lg:text-[58px]">
+          <h2 className="md:mt-20 text-[42px] font-extrabold leading-none tracking-[-0.045em] text-[#38240D] sm:text-[50px] md:text-[56px] lg:text-[58px]">
             Golden Education Standards
-          </h1>
+          </h2>
         </div>
 
         {/* Cards */}

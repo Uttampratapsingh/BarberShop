@@ -13,11 +13,39 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.gsobridalstudio.com"),
   title: {
-    default: "GSO Bridal Studio | Bridal Makeup & Salon in Balachaur",
+    default: "GSO Bridal Studio | Bridal Makeup & Beauty Salon in Balachaur",
     template: "%s | GSO Bridal Studio"
   },
   description:
-    "Bridal makeup, hairstyling, salon services, and beauty courses at GSO Bridal Studio in Balachaur, Punjab.",
+    "Bridal makeup, party makeup, hairstyling, salon services, and professional beauty courses at GSO Bridal Studio in Balachaur, Punjab.",
+  keywords: [
+    "bridal makeup Balachaur",
+    "makeup artist in Balachaur",
+    "beauty salon Balachaur",
+    "Punjabi bridal makeup",
+    "party makeup Punjab",
+    "makeup course Balachaur",
+    "beauty academy Balachaur"
+  ],
+  authors: [{ name: "GSO Bridal Studio" }],
+  creator: "GSO Bridal Studio",
+  publisher: "GSO Bridal Studio",
+  applicationName: "GSO Bridal Studio",
+  category: "Beauty and Personal Care",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1
+    }
+  },
+  alternates: {
+    canonical: "/"
+  },
   icons: {
     icon: "/r11.png"
   },

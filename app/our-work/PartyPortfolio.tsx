@@ -112,7 +112,7 @@ export default function PartyPortfolio() {
                 {/* Image */}
                 <img
                   src={card.image}
-                  alt={card.title}
+                  alt={`${card.title} party makeup look by GSO Bridal Studio in Balachaur`}
                   className="portfolio-card-image absolute inset-0 z-0 h-full w-full object-cover object-center brightness-[0.82] saturate-[0.9] transition-all duration-1000 ease-out group-hover:scale-[1.08] group-hover:brightness-100 group-hover:saturate-100"
                 />
 

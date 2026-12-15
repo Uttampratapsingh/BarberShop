@@ -1,7 +1,4 @@
 "use client";
-
-import React from "react";
-
 const BeautyJourney = () => {
     return (
         <section className="beauty-journey relative w-full overflow-hidden bg-[#713600] px-5 py-16 sm:px-8 md:px-12 lg:px-16 xl:px-20">
