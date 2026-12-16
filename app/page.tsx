@@ -38,7 +38,7 @@ const localBusinessJsonLd = {
   name: "GSO Bridal Studio",
   url: siteUrl,
   image: `${siteUrl}/og-image.jpg`,
-  hasMap: "https://maps.app.goo.gl/36g3yJB8tT1NUc8v9?g_st=iw",
+  hasMap: "https://maps.app.goo.gl/SEcZEUCafLcAdRKE9?g_st=ic",
   telephone: "+919781265400",
   email: "rajjpal33@gmail.com",
   description: "GSO Bridal Studio provides bridal makeup, party makeup, hairstyling, salon services, and professional beauty courses in Balachaur, Punjab.",
